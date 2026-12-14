@@ -1,11 +1,10 @@
 ---
 layout: page
 title: Data Ingestion and Data Flows in ADF
-description: 
+description:
 img: assets/img/azure/homepage.png
 importance: 1
 giscus_comments: true
-
 ---
 
 <div class="row">
@@ -29,7 +28,6 @@ This project focuses on using **Azure Data Factory (ADF)** to manage and process
         {% include figure.liquid path="assets/img/azure/architecture.png" title="architecture" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
-
 
 **<mark>Data Flow</mark>**
 
@@ -64,6 +62,7 @@ The second data flow(transform cases deaths) filtered case and death data specif
 </div>
 
 **<mark>Trigger</mark>**
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/azure/triggers.png" title="trigger" class="img-fluid rounded z-depth-1" %}
@@ -85,17 +84,18 @@ The second data flow(transform cases deaths) filtered case and death data specif
 
 <div class="row justify-content-sm-center">
 
-    <div class="col-sm-5 mt-3 mt-md-0">
+<div class="col-sm-5 mt-3 mt-md-0">
 
-        {% include figure.liquid path="assets/img/azure/move_sql_source.png" title="move_sql_source" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid path="assets/img/azure/move_sql_source.png" title="move_sql_source" class="img-fluid rounded z-depth-1" %}
 
-    </div>
+</div>
 
-    <div class="col-sm-5 mt-3 mt-md-0">
+<div class="col-sm-5 mt-3 mt-md-0">
 
-        {% include figure.liquid path="assets/img/azure/move_sql_sink.png" title="move_sql_sink" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid path="assets/img/azure/move_sql_sink.png" title="move_sql_sink" class="img-fluid rounded z-depth-1" %}
 
-    </div>
+</div>
+
 </div>
 
 once I process my data in a **data lake** and move it into a structured format in SQL for further analysis, reporting, and querying, it effectively becomes part of a **data warehouse**.
@@ -110,11 +110,11 @@ Variables are internal values set inside a pipeline. The value can be changed in
 
 <div class="row">
 
-    <div class="col-sm mt-3 mt-md-0">
+<div class="col-sm mt-3 mt-md-0">
 
-        {% include figure.liquid loading="eager" path="assets/img/azure/parameter.png" title="parameter" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" path="assets/img/azure/parameter.png" title="parameter" class="img-fluid rounded z-depth-1" %}
 
-    </div>
+</div>
 
 </div>
 
@@ -130,17 +130,17 @@ I am confused that why the confirmed cases column is null with all rows...But I 
 
 <div class="row justify-content-sm-center">
 
-    <div class="col-sm-5 mt-3 mt-md-0">
+<div class="col-sm-5 mt-3 mt-md-0">
 
-        {% include figure.liquid path="assets/img/azure/wrong_confirmed1.png" title="wrong_confirmed1" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid path="assets/img/azure/wrong_confirmed1.png" title="wrong_confirmed1" class="img-fluid rounded z-depth-1" %}
 
-    </div>
+</div>
 
-    <div class="col-sm-5 mt-3 mt-md-0">
+<div class="col-sm-5 mt-3 mt-md-0">
 
-        {% include figure.liquid path="assets/img/azure/wrong_confirmed2.png" title="wrong_confirmed2" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid path="assets/img/azure/wrong_confirmed2.png" title="wrong_confirmed2" class="img-fluid rounded z-depth-1" %}
 
-    </div>
+</div>
 
 </div>
 
@@ -148,11 +148,11 @@ Finally!!
 
 <div class="row justify-content-sm-center">
 
-    <div class="col-sm-8 mt-3 mt-md-0">
+<div class="col-sm-8 mt-3 mt-md-0">
 
-        {% include figure.liquid loading="eager" path="assets/img/azure/wrong_confirmed3.png" title="wrong_confirmed3" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" path="assets/img/azure/wrong_confirmed3.png" title="wrong_confirmed3" class="img-fluid rounded z-depth-1" %}
 
-    </div>
+</div>
 
 </div>
 
@@ -166,10 +166,10 @@ Unfortunately, I cannot create the Azure HDInsight cluster with the Student subs
 
 <div class="row justify-content-sm-center">
 
-    <div class="col-sm-8 mt-3 mt-md-0">
+<div class="col-sm-8 mt-3 mt-md-0">
 
-        {% include figure.liquid loading="eager" path="assets/img/azure/databricks.png" title="databricks" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" path="assets/img/azure/databricks.png" title="databricks" class="img-fluid rounded z-depth-1" %}
 
-    </div>
+</div>
 
 </div>

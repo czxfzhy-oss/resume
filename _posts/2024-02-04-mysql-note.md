@@ -2,7 +2,7 @@
 layout: post
 title: MySQL Syntax
 date: 2024-09-25 16:40:16
-description: 
+description:
 tags: MySQL
 categories: note
 giscus_comments: true
@@ -72,7 +72,7 @@ CREATE TABLE salary_survey (
 SELECT * FROM customer_purchases;
 
 ALTER TABLE customer_purchases
-DROP COLUMN 
+DROP COLUMN
 
 
 ALTER TABLE customer_purchases
@@ -108,10 +108,10 @@ ON table_name FOR EACH ROW
 <<some statement we want to execute by trigger>>
 <WHERE column_name =<OLD|NEW>.column_name>
 ```
-------------------------------------------------------------------
+
+---
 
 **EER diagrams and database tables**
-
 
 important concept regarding **EER diagrams** and **their synchronization with database tables**
 

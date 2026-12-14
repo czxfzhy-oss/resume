@@ -2,7 +2,7 @@
 layout: post
 title: Gen AI:Chatbot for SQL
 date: 2025-01-04 16:40:16
-description: 
+description:
 tags: GenerativeAI
 categories: SimpleGenAIproject
 giscus_comments: true
@@ -17,7 +17,6 @@ giscus_comments: true
     We try to connect Mysql in langchain.
 </div>
 
-
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/post/langchain_sql.png" title="langchain_sql" class="img-fluid rounded z-depth-1" %}
@@ -27,7 +26,6 @@ giscus_comments: true
     Setting up the connection
 </div>
 
-
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/post/ask_sql.png" title="ask_sql" class="img-fluid rounded z-depth-1" %}
@@ -36,7 +34,6 @@ giscus_comments: true
 <div class="caption">
     We can ask question now.
 </div>
-
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
@@ -64,7 +61,6 @@ giscus_comments: true
 <div class="caption">
     Examination of the answer 2
 </div>
-
 
 Code:
 
@@ -121,8 +117,8 @@ def configure_db(db_uri,mysql_host=None,mysql_user=None,mysql_password=None,mysq
         if not (mysql_host and mysql_user and mysql_password and mysql_db):
             st.error("Please provide all MySQL connection details.")
             st.stop()
-        return SQLDatabase(create_engine(f"mysql+mysqlconnector://{mysql_user}:{mysql_password}@{mysql_host}/{mysql_db}"))   
-    
+        return SQLDatabase(create_engine(f"mysql+mysqlconnector://{mysql_user}:{mysql_password}@{mysql_host}/{mysql_db}"))
+
 if db_uri==MYSQL:
     db=configure_db(db_uri,mysql_host,mysql_user,mysql_password,mysql_db)
 else:
@@ -156,7 +152,7 @@ if user_query:
         st.session_state.messages.append({"role":"assistant","content":response})
         st.write(response)
 
-        
+
 
 
 ```

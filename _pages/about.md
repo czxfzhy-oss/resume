@@ -2,14 +2,13 @@
 layout: about
 title: About
 permalink: /
-subtitle: 
+subtitle:
 
 profile:
   align: right
   image: hz.png
   image_circular: true # crops the image to make it circular
   more_info: >
-
 
 news: true # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"

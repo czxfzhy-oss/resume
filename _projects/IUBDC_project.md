@@ -7,4 +7,5 @@ importance: 3
 
 giscus_comments: true
 ---
-[[Poster]](https://howardzhan2025.top/assets/pdf/IUBDC_poster.pdf) [[IUBDC2024]](https://live.stemfellowship.org/case-study/iubdc-ai-challenge-2024/) [[Linkedin]](https://www.linkedin.com/posts/howard-zhan-9556a92bb_grateful-for-an-inspiring-day-at-the-stem-activity-7223673717669703680-qQhr/?utm_source=share&utm_medium=member_desktop) 
+
+[[Poster]]({{ '/assets/pdf/IUBDC_poster.pdf' | relative_url }}) [[IUBDC2024]](https://www.stemfellowship.org/iubdc-projects/2024) [[Linkedin]](https://www.linkedin.com/posts/howard-zhan-9556a92bb_grateful-for-an-inspiring-day-at-the-stem-activity-7223673717669703680-qQhr/?utm_source=share&utm_medium=member_desktop)

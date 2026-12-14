@@ -39,7 +39,6 @@ In this project, the content is organized into five main sections: ROS basics an
     rqt_graph for checking the correlation of topic and node.
 </div>
 
-
 **OpenCV**
 
 <div class="row justify-content-sm-center">
@@ -50,7 +49,6 @@ In this project, the content is organized into five main sections: ROS basics an
 <div class="caption">
     it can implement many open source samples of opencv.
 </div>
-
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-5 mt-3 mt-md-0">
@@ -65,6 +63,7 @@ In this project, the content is organized into five main sections: ROS basics an
 </div>
 
 **Laser**
+
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/ros/laser_init.png" title="laser_init" class="img-fluid rounded z-depth-1" %}
@@ -150,5 +149,4 @@ In this project, the content is organized into five main sections: ROS basics an
     trained by own datasets through yolo pre-trained model.
 </div>
 
-
-****
+---

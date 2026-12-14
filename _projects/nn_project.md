@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Sentiment Analysis on Movie Reviews:A predictive model with pre-trained Bert by PyTorch
-description: 
+description:
 img: assets/img/nn_project/homepage.png
 importance: 1
 
 giscus_comments: true
 ---
 
-[[Code]](https://howardzhan2025.top/assets/html/sentiment_analysis_pt_Huaye-final.html) [[PPT]](https://howardzhan2025.top/assets/pdf/neural_networks_pytorch_Huaye.pdf) [[Demo]](https://howardzhan2025.top/assets/video/sentiment_analysis_demo.mp4)
+[[Code]]({{ '/assets/html/sentiment_analysis_pt_Huaye-final.html' | relative_url }}) [[PPT]]({{ '/assets/pdf/neural_networks_pytorch_Huaye.pdf' | relative_url }}) [[Demo]]({{ '/assets/video/sentiment_analysis_demo.mp4' | relative_url }})
 
 In this project, I explored sentiment analysis on movie reviews using a predictive model powered by a pre-trained BERT model implemented with PyTorch. BERT’s ability to understand context makes it perfect for analyzing and predicting sentiment in movie reviews.
 
@@ -41,7 +41,6 @@ In this project, I explored sentiment analysis on movie reviews using a predicti
     Finally, I can fetch dataset in Kaggle through kaggle api.
 </div>
 
-
 **Transfer learning and fine tuning**
 
 What is Transfer learning and fine-tuning?
@@ -52,12 +51,11 @@ Fine-tuning is a Fine-tuning is a transfer learning technique where I take a pre
 
 <u>When I first learned about transfer learning and fine-tuning, a few questions came to mind:</u>
 
-1. *Do only the new layers need to be trained during transfer learning?*
-  
-2. *how can I fine-tuning the pre-trained model without training it?*
-  
-3. *If I fine-tune the entire model, is it still different from training the pre-trained model from scratch?*
-  
+1. _Do only the new layers need to be trained during transfer learning?_
+
+2. _how can I fine-tuning the pre-trained model without training it?_
+
+3. _If I fine-tune the entire model, is it still different from training the pre-trained model from scratch?_
 
 When I fine-tune the entire model, I am still leveraging the pre-trained weights and representations from the original BERT model. The key difference is that I am allowing those pre-trained layers to be updated during the fine-tuning process, rather than keeping them completely frozen.
 
