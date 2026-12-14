@@ -1,0 +1,70 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Huaye Zhan
+    - name: Label
+      value: Data Engineer | ML Engineer | ROS Software Engineer
+    - name: Date of Birth
+      value: 15th August 1997
+    - name: Languages
+      value: English, Hakka (native), Mandarin (native), Teochew(native), Cantonese
+    - name: Email
+      value: huayezhan@protonmail.com
+    - name: Location
+      value: GTA(Greater Toronto Area), Canada
+
+- title: Certifications
+  type: list
+  contents:
+    - AWS Certified Machine Learning Engineer – Associate
+    - TTC Hackathon:The Third Place
+
+- title: Skills
+  type: list
+  contents:
+    - Proficiency with <b>Python, SQL,</b> and utilizing SQL in data solutions.
+    - Familiarity with <b>MLOps practices, version control, and CI/CD pipelines</b> for machine learning.
+    - Experience with cloud computing services:<b>(Microsoft Azure:ADF, Azure Databricks) and AWS.</b>
+    - Familiarity with deploying ML models:<b>Regression, Times Series Forecasting, NLP, Classification, Clustering, Dimensionality reduction, etc.</b>
+    - Experience with popular ML/DL frameworks:<b>TensorFlow, PyTorch, Scikit-Learn, Huggingface.</b>
+    - Familiarity with scalable distributed computing frameworks:<b>Pyspark.</b>
+    - Experience with Data visualization tools:<b>Power BI.</b>
+    - Strong problem-solving skills and the ability to work on complex projects independently or collaboratively.
+
+- title: Key Areas of Expertise
+  type: list
+  contents:
+    - 7+ years of experience in <b>Python, Linux environments</b>.
+    - 5+ years of expertise in <b>ROS software development</b>.
+    - 5+ years of experience in <b>Machine Learning and Cloud Data solutions</b>.
+    - 2+ years of project experience with <b>BERT, DistilBERT, MobileBERT, TinyBERT, T5, ViT.</b>
+    - 2+ years of hands-on experience with <b>Generative AI, LLM, Vector Database, Lora/QLora, Finetuning framework.</b>
+
+- title: Education
+  type: time_table
+  contents:
+    - title: Artificial Intelligence - Software Engineer Technology (Fast-track)
+      institution: Centennial College, Toronto, Canada
+      year: 2024 - 2025
+      description:
+        - "Data Scientist and Machine Learning Engineer"
+    - title: Bachelor degree in Mechanical Engineering, Robotics and Automation
+      institution: Guangdong University of Technology, Guangzhou, China
+      year: 2015 - 2019
+      description:
+        - "Thesis: Human Pose Estimation Based on Deep Learning"
+        - "Supervisor: Dr. Juan Rojas"
+
+- title: Working Experience
+  type: time_table
+  contents:
+    - title: ROS Software Engineer and Data Scientist
+      institution: ZMROBO
+      year: 2019 - 2023
+      description:
+        - "Develop ROS Self-driving Car"
+        - "Design Curriculum of ROS"
+        - "Data analysis on business marketing of educational robots"
+        - "Deep learning and machine learning with ROS"
+
